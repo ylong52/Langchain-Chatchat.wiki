@@ -1,0 +1,1 @@
+最低显存要求：7GBChatGLM2-6B&推荐显卡：RTX3060,RTX2060LLaMA-7B最低显存要求：11GB
